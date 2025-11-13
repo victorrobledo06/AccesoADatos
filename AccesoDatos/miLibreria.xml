@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<libreria cp="10300" lugar="Navalmoral de la Mata" nombre="Víctor">
+    <listaLibro>
+        <Libro>
+            <titulo>El sol</titulo>
+            <autor>Jorge Martín</autor>
+            <editorial>ElPais</editorial>
+            <isbn>1</isbn>
+        </Libro>
+        <Libro>
+            <titulo>La Luna</titulo>
+            <autor>Sergio Molano</autor>
+            <editorial>ElMundo</editorial>
+            <isbn>2</isbn>
+        </Libro>
+    </listaLibro>
+</libreria>

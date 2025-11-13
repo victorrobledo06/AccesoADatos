@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<personas>
+  <persona>
+          <id doc="DNI">12456598N</id>
+          <nombre>Jose</nombre>
+          <edad>25</edad>
+  </persona>
+  <persona>
+            <id doc="TIE">L212132P</id>
+            <nombre>Carlos</nombre>
+            <edad>23</edad>  
+  </persona>
+</personas>

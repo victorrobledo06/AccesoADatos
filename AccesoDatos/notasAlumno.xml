@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Alumnos>
+  <Alumno>
+    <Expediente>1</Expediente>
+    <Nombre>sergio</Nombre>
+    <Nota>10.0</Nota>
+  </Alumno>
+  <Alumno>
+    <Expediente>2</Expediente>
+    <Nombre>victor</Nombre>
+    <Nota>5.0</Nota>
+  </Alumno>
+  <Alumno>
+    <Expediente>5</Expediente>
+    <Nombre>javi</Nombre>
+    <Nota>8.0</Nota>
+  </Alumno>
+</Alumnos>
