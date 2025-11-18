@@ -1,12 +1,12 @@
 package VentasSegundaMano;
 
-import java.awt.List;
 import java.io.Serializable;
 import java.util.ArrayList;
 
+import javax.xml.bind.annotation.XmlElement;
+import javax.xml.bind.annotation.XmlElementWrapper;
 import javax.xml.bind.annotation.XmlRootElement;
 
-import PruebaUnidad1.Persona1;
 
 @XmlRootElement
 public class ListaProductos implements Serializable{
@@ -18,9 +18,10 @@ public class ListaProductos implements Serializable{
 	}
 
 	public ListaProductos(ArrayList<Productos> listaProductos) {
-		super();
 		this.listaProductos = listaProductos;
 	}
+	@XmlElementWrapper(name = "listaProductos")
+	@XmlElement(name = "Producto")
 
 	public ArrayList<Productos> getListaProductos() {
 		return listaProductos;
@@ -28,6 +29,10 @@ public class ListaProductos implements Serializable{
 
 	public void setListaProductos(ArrayList<Productos> listaProductos) {
 		this.listaProductos = listaProductos;
+	}
+	
+	public void anadirProducto(Productos p) {
+		listaProductos.add(p);
 	}
 	
 	public void mostrarProductos() {

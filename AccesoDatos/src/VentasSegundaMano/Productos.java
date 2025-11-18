@@ -1,6 +1,16 @@
 package VentasSegundaMano;
 
-public class Productos {
+import java.io.Serializable;
+
+import javax.xml.bind.annotation.XmlTransient;
+import javax.xml.bind.annotation.XmlType;
+
+import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
+
+@XmlType(propOrder = {"nombre","talla", "color","precio","estado"})
+@JsonIgnoreProperties({"stock","descuento","coste","nombre","talla","color","estado"})
+
+public class Productos implements Serializable{
 	private int id, stock, descuento, precio, coste;
 	private String nombre, talla, color, estado;
 
@@ -8,20 +18,21 @@ public class Productos {
 		super();
 	}
 
-	public Productos(int id, int stock, int descuento, int precio, int coste, String nombre, String talla, String color,
+	public Productos(int id, String nombre,String talla, String color, int stock, int precio, int coste, int descuento,   
 			String estado) {
 		super();
 		this.id = id;
-		this.stock = stock;
-		this.descuento = descuento;
-		this.precio = precio;
-		this.coste = coste;
 		this.nombre = nombre;
 		this.talla = talla;
 		this.color = color;
+		this.stock = stock;
+		this.precio = precio;
+		this.coste = coste;
 		this.estado = estado;
+		this.descuento = descuento;
 	}
 
+	@XmlTransient
 	public int getId() {
 		return id;
 	}
@@ -29,7 +40,7 @@ public class Productos {
 	public void setId(int id) {
 		this.id = id;
 	}
-
+	@XmlTransient
 	public int getStock() {
 		return stock;
 	}
@@ -37,7 +48,7 @@ public class Productos {
 	public void setStock(int stock) {
 		this.stock = stock;
 	}
-
+	@XmlTransient
 	public int getDescuento() {
 		return descuento;
 	}
@@ -53,7 +64,7 @@ public class Productos {
 	public void setPrecio(int precio) {
 		this.precio = precio;
 	}
-
+	@XmlTransient
 	public int getCoste() {
 		return coste;
 	}
@@ -100,5 +111,7 @@ public class Productos {
 				+ ", coste=" + coste + ", nombre=" + nombre + ", talla=" + talla + ", color=" + color + ", estado="
 				+ estado + "]";
 	}
+
+	
 
 }
